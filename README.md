@@ -19,6 +19,8 @@ A curated list of tools for building and running AI agents safely.
 - [FastMCP](https://github.com/jlowin/fastmcp) — Fast, Pythonic way to build 
   MCP servers.
 - [mcp-use](https://github.com/mcp-use/mcp-use) — Open source MCP client library.
+- [Agent QA](https://github.com/vostride/agent-qa) — MCP-enabled QA tool for
+  running natural-language web and mobile tests.
 - [Glama](https://glama.ai/mcp/servers) — Directory of 12,000+ MCP servers.
 - [PulseMCP](https://pulsemcp.com) — MCP server directory and weekly newsletter.
 
